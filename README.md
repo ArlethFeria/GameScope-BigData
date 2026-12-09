@@ -338,7 +338,7 @@ Un proyecto que combina nuestro interés por los videojuegos y nuestra carrera.
 
 Gracias por explorar nuestro trabajo. ♡
 
-*Made with data, games and passion.*
+*uwu*
 
 **Arleth & Verónica — 2026**
 
